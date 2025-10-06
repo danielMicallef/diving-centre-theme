@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button"
 import { Waves, Menu } from "lucide-react"
 import Link from "next/link"
+import { BookingModal } from "./booking-modal"
 
 export function Hero() {
   return (
@@ -62,13 +63,15 @@ export function Hero() {
             <Button asChild size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90 text-lg px-8">
               <Link href="#courses">Explore Courses</Link>
             </Button>
-            <Button
-              size="lg"
-              variant="outline"
-              className="bg-white/10 text-white border-white hover:bg-white/20 text-lg px-8"
-            >
-              Book Now
-            </Button>
+            <BookingModal>
+              <Button
+                size="lg"
+                variant="outline"
+                className="bg-white/10 text-white border-white hover:bg-white/20 text-lg px-8"
+              >
+                Book Now
+              </Button>
+            </BookingModal>
           </div>
         </div>
       </div>
